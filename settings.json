@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "titanium.mgcloud.site",
-    "port": 19136,
+    "ip": "15.252.138.25",
+    "port": 25565,
     "version": "1.21.1"
   },
   "position": {
